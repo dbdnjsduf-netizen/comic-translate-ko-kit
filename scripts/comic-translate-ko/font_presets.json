@@ -1,0 +1,193 @@
+{
+ "_설명": "글씨 종류별 기본 글꼴(2026-11-22). 원문 글씨 종류만 눈으로 정하고 여기서 바로 고른다(비교 없이). 스타일 이름(영문 키)과 한국어 이름을 trans.json style·draw font·hk.font·signplane font 어디에나 그대로 쓸 수 있다. font_bold는 **굵게** 표시용, alt는 기본이 확연히 안 맞을 때 한 번만 바꿔 볼 두 번째 후보. size는 원문 글자 높이 대비 em 배율(손글씨는 잉크가 작다).",
+ "presets": {
+  "dialog": {
+   "ko": "대사",
+   "font": "Arita4.0_SB.otf",
+   "font_bold": "Arita4.0_B.otf",
+   "alt": "Arita4.0_M.otf",
+   "size": 1.0,
+   "use": "일반 말풍선 대사(서양·일본 만화 모두). 강조는 **굵게**"
+  },
+  "dialog_round": {
+   "ko": "둥근대사",
+   "font": "NanumSquareRoundB.ttf",
+   "font_bold": "NanumSquareRoundEB.ttf",
+   "alt": "GowunDodum-Regular.ttf",
+   "size": 1.0,
+   "use": "둥근 그림체·어린이·개그 만화 대사"
+  },
+  "whisper": {
+   "ko": "속삭임",
+   "font": "NanumSquareL.ttf",
+   "font_bold": "NanumSquareR.ttf",
+   "alt": "Arita4.0_L.otf",
+   "size": 1.0,
+   "use": "작은 혼잣말·속삭임(가는 고딕)"
+  },
+  "shout": {
+   "ko": "외침",
+   "font": "Arita4.0_B.otf",
+   "font_bold": "Jalnan2TTF.ttf",
+   "alt": "Jalnan2TTF.ttf",
+   "size": 1.0,
+   "use": "풍선 안 외침·강한 강조"
+  },
+  "narration": {
+   "ko": "명조내레이션",
+   "font": "RIDIBatang.otf",
+   "font_bold": "NotoSerifKR-VF.ttf@700",
+   "alt": "NotoSerifKR-VF.ttf@500",
+   "size": 1.0,
+   "use": "세리프 내레이션·편지·소설체(큰 글자)",
+   "tracking": 0.03,
+   "leading": 1.32
+  },
+  "mincho": {
+   "ko": "명조캡션",
+   "font": "batang.ttc",
+   "font_bold": "batang.ttc",
+   "alt": "NanumMyeongjoBold.ttf",
+   "size": 1.0,
+   "use": "일본 만화 명조 캡션(출력 30~40px의 작은 명조). RIDIBatang은 작으면 고딕처럼 보인다",
+   "tracking": 0.02,
+   "leading": 1.3
+  },
+  "serif_title": {
+   "ko": "명조제목",
+   "font": "NanumMyeongjoExtraBold.ttf",
+   "font_bold": "NanumMyeongjoExtraBold.ttf",
+   "alt": "SongMyung-Regular.ttf",
+   "size": 1.0,
+   "use": "획 대비가 뚜렷한 명조 제목·표지 문구"
+  },
+  "neat_hand": {
+   "ko": "바른손글씨",
+   "font": "NanumBarunpenB.ttf",
+   "font_bold": "NanumBarunpenB.ttf",
+   "alt": "NanumBarunpenR.ttf",
+   "size": 1.1,
+   "use": "반듯하게 또박또박 쓴 펜 글씨(필기·메모장·교과서식 손글씨)"
+  },
+  "thin_hand": {
+   "ko": "얇은손글씨",
+   "font": "NanumDdarEGeEomMaGa.ttf",
+   "font_bold": "NanumDdarEGeEomMaGa.ttf",
+   "alt": "NanumNaMuJeongWeon.ttf",
+   "size": 1.4,
+   "use": "볼펜·연필·가는 펜 메모(획이 가늘다)"
+  },
+  "marker_hand": {
+   "ko": "보통손글씨",
+   "font": "GamjaFlower-Regular.ttf",
+   "font_bold": "Gaegu-Bold.ttf",
+   "alt": "PoorStory-Regular.ttf",
+   "size": 1.15,
+   "use": "둥근 마커로 쓴 손글씨 문장(일러스트 공지·작가 코멘트·손글씨 대사). 2026-11-22 공지 일러스트에서 원문 굵기에 가장 가까웠다"
+  },
+  "thick_hand": {
+   "ko": "굵은손글씨",
+   "font": "Gaegu-Bold.ttf",
+   "font_bold": "Gaegu-Bold.ttf",
+   "alt": "NanumSoMiCe.ttf",
+   "size": 1.3,
+   "use": "굵은 마커·크레용 외침 한두 마디, 명찰·이름표. 대사 전체에는 쓰지 않는다(손글씨 대사는 보통손글씨, 2026-11-23). Gaegu에 …·♡가 없다(자동 대체)"
+  },
+  "scribble": {
+   "ko": "흘림낙서",
+   "font": "NanumPenScript-Regular.ttf",
+   "font_bold": "NanumPenScript-Regular.ttf",
+   "alt": "HiMelody-Regular.ttf",
+   "size": 1.45,
+   "use": "빠르게 흘려 쓴 메모·낙서. 작으면 안 읽히니 크게"
+  },
+  "brush_pen": {
+   "ko": "붓펜손글씨",
+   "font": "KCC-Ahnjunggeun.ttf",
+   "font_bold": "NanumBrushScript-Regular.ttf",
+   "alt": "NanumBrushScript-Regular.ttf",
+   "size": 1.3,
+   "use": "가는 붓펜 손글씨(획 끝이 가늘어짐)"
+  },
+  "sfx_line": {
+   "ko": "가는선효과음",
+   "font": "NanumPenScript-Regular.ttf",
+   "font_bold": "NanumPenScript-Regular.ttf",
+   "alt": "HiMelody-Regular.ttf",
+   "size": 1.05,
+   "use": "가는 마커 선으로 휙 그은 효과음(ゴオオッ 같은 일러스트 효과음). 크기는 원문 글자 상자의 긴 변에 맞춘다"
+  },
+  "sfx_brush": {
+   "ko": "거친붓효과음",
+   "font": "EastSeaDokdo-Regular.ttf",
+   "font_bold": "KirangHaerang-Regular.ttf",
+   "alt": "KirangHaerang-Regular.ttf",
+   "size": 1.1,
+   "use": "거친 붓·먹 효과음, 마커 결이 보이는 효과음"
+  },
+  "sfx_heavy": {
+   "ko": "굵은효과음",
+   "font": "BlackHanSans-Regular.ttf",
+   "font_bold": "GasoekOne-Regular.ttf",
+   "alt": "GasoekOne-Regular.ttf",
+   "size": 1.0,
+   "use": "굵고 묵직한 효과음(쾅·콰앙). 기울고 거칠면 alt"
+  },
+  "sfx_marker": {
+   "ko": "마커효과음",
+   "font": "GothicA1-Black.ttf",
+   "font_bold": "GothicA1-Black.ttf",
+   "alt": "NanumSquareRoundEB.ttf",
+   "size": 1.0,
+   "use": "굵기 고른 굵은 마커 획에 가장자리가 작은 혹으로 오돌토돌한 효과음(ドォン). 원문이 그런 글씨일 때만. hand에서 hk.marker_sfx로 그린다"
+  },
+  "sfx_tall": {
+   "ko": "좁은효과음",
+   "font": "BlackHanSans-Regular.ttf",
+   "font_bold": "BlackHanSans-Regular.ttf",
+   "alt": "BlackHanSans-Regular.ttf",
+   "size": 1.0,
+   "use": "좁고 높은 효과음·세로로 긴 글자"
+  },
+  "sfx_round": {
+   "ko": "둥근효과음",
+   "font": "BagelFatOne-Regular.ttf",
+   "font_bold": "BagelFatOne-Regular.ttf",
+   "alt": "NanumSquareRoundEB.ttf",
+   "size": 1.0,
+   "use": "둥글고 통통한 귀여운 효과음"
+  },
+  "sign": {
+   "ko": "간판",
+   "font": "Gugi-Regular.ttf",
+   "font_bold": "BlackHanSans-Regular.ttf",
+   "alt": "Gugi-Regular.ttf",
+   "size": 1.0,
+   "use": "간판·표지판·라벨의 반듯한 고딕"
+  },
+  "title": {
+   "ko": "제목",
+   "font": "BlackHanSans-Regular.ttf",
+   "font_bold": "BlackHanSans-Regular.ttf",
+   "alt": "Jalnan2TTF.ttf",
+   "size": 1.0,
+   "use": "굵은 큰 제목"
+  },
+  "pop": {
+   "ko": "팝제목",
+   "font": "Jalnan2TTF.ttf",
+   "font_bold": "Jalnan2TTF.ttf",
+   "alt": "BagelFatOne-Regular.ttf",
+   "size": 1.0,
+   "use": "통통한 팝 제목·광고 문구"
+  },
+  "pixel": {
+   "ko": "화면글씨",
+   "font": "DungGeunMo.ttf",
+   "font_bold": "DungGeunMo.ttf",
+   "alt": "neodgm.ttf",
+   "size": 1.0,
+   "use": "컴퓨터·기계 화면, 도트 게임 글씨"
+  }
+ }
+}

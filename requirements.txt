@@ -1,0 +1,8 @@
+# PyTorch (CUDA 버전은 README 안내에 따라 별도 설치 권장)
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+pillow>=10.3.0
+scipy>=1.12.0
+spandrel>=0.3.4
+pyyaml>=6.0
